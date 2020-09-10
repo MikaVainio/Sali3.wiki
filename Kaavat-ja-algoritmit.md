@@ -16,4 +16,4 @@ jossa sukupuoli 1, jos mies ja 0, jos nainen.
 
 Painoindeksi lasketaan kaavalla paino jaettuna pituuden neliöllä, eli paino (kg) / (pituus(m) x pituus(m))
 
-Laskentakaavat on saatu Wikipediasta [Rasvaprosentti](https://fi.wikipedia.org/wiki/Rasvaprosentti)
+Laskentakaavat on saatu Wikipedian [Rasvaprosentti](https://fi.wikipedia.org/wiki/Rasvaprosentti)-artikkelista
