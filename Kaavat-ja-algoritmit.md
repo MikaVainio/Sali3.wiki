@@ -15,3 +15,5 @@ Aikuisen rasvaprosentti = (1.20 × painoindeksi) + (0.23 × ikä) − (10.8 × s
 jossa sukupuoli 1, jos mies ja 0, jos nainen.
 
 Painoindeksi lasketaan kaavalla paino jaettuna pituuden neliöllä, eli paino (kg) / (pituus(m) x pituus(m))
+
+Laskentakaavat on saatu Wikipediasta [Rasvaprosentti](https://fi.wikipedia.org/wiki/Rasvaprosentti)
