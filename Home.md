@@ -9,8 +9,7 @@ Testien jälkeen koodia siivottiin ja luokkien rakennetta järkeistettiin. Uusi 
 
 ![Uusi luokkakaatio](https://github.com/MikaVainio/Sali3/blob/master/Docs/Pictures/UusiLuokkaKaavio.png)
 
-Kaavion piirtämisen jälkeen `BMI`-metodi siirretiin `Rasvaprosentti`-luokkaan staattiseksi metodiksi. Lisäksi
-luokkaan luotiin vielä staattinen metodi `Ika`, jolla lasketaan rasvaprosentin laskennassa tarvitta asiakkaan ikä. Metodi on toteutettu seuraavasti:
+Kaavion piirtämisen jälkeen `BMI`-metodi siirretiin `Rasvaprosentti`-luokkaan staattiseksi metodiksi. `LaskeIka `-metodin nimeksi lopullisessa koodiss tuli `Ika` Sillä lasketaan rasvaprosentin laskennassa tarvittava asiakkaan ikä. Metodi on toteutettu seuraavasti:
 ``` C#
 // Staattinen metodi iän laskemiseksi
         static public int Ika(string syntymapaiva)
